@@ -1,0 +1,62 @@
+# SparkBot
+
+> SparkBot is a free, open-source table assistant for online poker: it attaches to your tables and executes the strategy you configure.
+
+SparkBot is a desktop app for people who want a poker bot that plays for them. A bot is four sliders, shown in plain words: how many hands it plays, how often it raises, how often it bluffs and how easily it folds. You set the sliders in the Editor, or start from a preset, and the app describes the result in one sentence, for example "Plays few hands, raises hard, rarely bluffs."
+
+Connect your poker room account in Settings, pick the stakes and the number of tables, and press Play. SparkBot joins the tables and plays every hand on its own: folding, calling, betting, raising, every street, every decision logged. It plays up to six tables at once, NL2 to NL100, 6-max and heads-up.
+
+The tuning loop improves the bot between sessions. Each session makes 24 copies of the bot with small random changes, plays all 25 versions at the same kind of tables against the same player pool, and keeps the best five. A session is 250,000 hands and a run is 60 sessions by default. The chart shows the win rate by session in big blinds per 100 hands (bb/100). In the example run in the README, the bot "Granite" goes from −6.0 bb/100 in session 1 to +4.1 bb/100 in session 40, first wins in session 19.
+
+The Play screen shows a live table with SparkBot acting, hand by hand. The Match screen shows how many chips the bot wins from each player type (Rock, Maniac, Calling station, TAG, Shark), and the Bots screen shows all six profiles as cards.
+
+SparkBot is not a solver and not a neural network: the bot follows simple rules set by the four sliders, and the tuning is a small evolutionary algorithm. No graphics card, no API key, no cloud service. Bots and runs are stored on the user's own disk, and there is no telemetry.
+
+## Key facts
+
+- Price: free, no account, no ads, no paid tier
+- License: MIT
+- Platforms: Windows 10 / 11 (x64), macOS 12+ (Apple Silicon and Intel), Linux x64 (AppImage and .deb)
+- Version: 1.0.0
+- Rooms: the supported rooms; up to 6 tables at the same time; NL2 to NL100
+- Game: no-limit Texas Hold'em, 6-max and heads-up, 100 bb buy-ins, real tables and real stakes
+- Requirements: 64-bit processor, 4 GB RAM, 200 MB of disk; no graphics card needed
+- Built with: Tauri 2, Rust, SQLite
+
+## Features
+
+- Real-time table execution at the rooms you play, with account sign-in inside the app
+- Up to six tables at the same time, NL2 to NL100
+- Four-slider bot editor with six presets and a plain-language description of the bot
+- Tuning loop between sessions: 25 versions per session, the best five kept
+- Win-rate chart by session in bb/100, with the first winning session marked
+- Five player-type profiles: Rock (tight, passive), Maniac (loose, aggressive), Calling station (calls nearly everything), TAG (tight-aggressive), Shark (balanced)
+- Match screen: chips won from each player type, one bar per type, adding up to the overall win rate
+- Hand-by-hand log of every decision the bot makes
+- Saved random seed per run, so a run can be repeated exactly
+- Settings for rooms, tables at the same time, hands per session, sessions per run, processor threads
+
+## Common questions
+
+- Which poker rooms does SparkBot support? — the supported rooms. Sign in once in Settings.
+- Does SparkBot really play on its own? — Yes. It joins the tables and plays every hand, every street, every decision, logged.
+- Is SparkBot a poker bot or a trainer? — A poker bot. It plays real hands at real tables on your account.
+- How do I start a session? — Install, sign in to your room account in Settings, pick stakes and tables, press Play.
+- Is SparkBot free? — Yes. Free and open source under the MIT license. You need your own room account and bankroll.
+- How strong is the bot? Is it a GTO solver? — No, it is not a solver. Four sliders plus a tuning loop; it beats soft player pools, strong regulars still beat it.
+- What does +4.1 bb/100 mean? — The bot won 4.1 big blinds for every 100 hands it played across all live tables of the run.
+- How does the tuning work? — Each session copies the bot 24 times with small random changes, plays all 25 versions at the same kind of tables and keeps the best five.
+- Does SparkBot use AI or a language model? — No neural network and no language model; the tuning is a small evolutionary algorithm that runs on the processor.
+- Can I run it on a VPS and play 24/7? — Yes, a 4-core VPS runs six NL10 tables comfortably.
+- Is SparkBot affiliated with a poker room? — No. It is an independent open-source project.
+
+## Links
+
+- [README](https://github.com/Rivetsestation/sparkbot-poker-auto-bot#readme): the operator's log: session table, player types, how the tuning works, limits, download and FAQ
+- [Download](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest): Windows installer and portable zip, macOS universal DMG, Linux AppImage and .deb, SHA256SUMS.txt
+- [Design notes](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/blob/main/design/DESIGN.md): screens, palette, type and the list of things to verify before publishing
+- [README en español](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/blob/main/README.es.md): Spanish version of the README
+- [README بالعربية](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/blob/main/README.ar.md): Arabic (right-to-left) version of the README
+- [README हिन्दी में](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/blob/main/README.hi.md): Hindi version of the README
+- [README 简体中文版](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/blob/main/README.zh-CN.md): Simplified Chinese version of the README
+- [README ภาษาไทย](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/blob/main/README.th.md): Thai version of the README
