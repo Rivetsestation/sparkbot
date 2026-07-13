@@ -1,0 +1,25 @@
+name: Feature request
+description: Suggest a feature or improvement for SparkBot
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What would this let you do?
+      placeholder: "I want to see how my bot does when two Maniacs sit at the table instead of one…"
+    validations:
+      required: true
+  - type: textarea
+    id: solution
+    attributes:
+      label: Proposed solution
+      description: How should it work? For a new player type, give its four slider values, three style words and one sentence on how to beat it.
+  - type: checkboxes
+    id: confirm
+    attributes:
+      label: Checks
+      options:
+        - label: I searched existing issues and Discussions
+          required: true
+        - label: The idea keeps SparkBot free and open source (no paid tier, no telemetry, no room outside the five supported)
+          required: true

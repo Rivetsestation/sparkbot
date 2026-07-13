@@ -1,0 +1,47 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SparkBot — social preview 1280×640 (GitHub, Open Graph)</title>
+<link rel="stylesheet" href="../sparkbot.css">
+<style>
+html,body{width:1280px;height:640px}
+.s{position:relative;width:1280px;height:640px;overflow:hidden;background:var(--bg)}
+.brand{position:absolute;left:64px;top:52px;display:flex;align-items:center;gap:14px;font-size:29px;font-weight:600;margin:0;letter-spacing:-.004em}
+.h{position:absolute;left:64px;top:132px;font-size:68px;font-weight:700;letter-spacing:-.012em;line-height:1.07}
+.sub{position:absolute;left:64px;top:374px;font-size:26px;color:var(--text-2)}
+.off{position:absolute;left:64px;top:420px;display:flex;align-items:center;gap:11px;font-size:21px;color:var(--text-3)}
+.big{position:absolute;right:64px;top:118px;font-size:176px;font-weight:700;letter-spacing:-.02em;line-height:.86;color:var(--acc);white-space:nowrap}
+.big small{font-size:31px;font-weight:500;letter-spacing:0;color:var(--text-2);margin-left:14px}
+.cap{position:absolute;right:64px;top:290px;font-size:22px;color:var(--text-2)}
+svg.c{position:absolute;left:0;top:0}
+.be{font-family:var(--mono);font-size:18px;fill:var(--text-3)}
+</style>
+</head>
+<body>
+<div class="s">
+  <svg class="c" id="c" width="1280" height="640" viewBox="0 0 1280 640"></svg>
+  <div class="brand"><svg width="40" height="40" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="17" rx="5" fill="none" stroke="#d7f24a" stroke-width="2"/><rect x="7.5" y="10" width="3" height="3" rx=".6" fill="#d7f24a"/><rect x="13.5" y="10" width="3" height="3" rx=".6" fill="#d7f24a"/><path d="M9 16.5h6" stroke="#d7f24a" stroke-width="2" stroke-linecap="round"/></svg>SparkBot</div>
+  <div class="h">Tune a poker bot.<br>It plays<br>the live tables.</div>
+  <div class="sub">Free, open-source auto-play poker bot</div>
+  <div class="off"><svg width="20" height="20" viewBox="0 0 15 15"><circle cx="7.5" cy="7.5" r="6.2" fill="none" stroke="#d7f24a" stroke-width="1.3"/><path d="M4 7.6 6.6 10.2 11 5.4" fill="none" stroke="#d7f24a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Live at the biggest poker rooms</div>
+  <div class="big">+4.1<small>bb/100</small></div>
+  <div class="cap">win rate after 40 live sessions</div>
+</div>
+<script>
+// the run from the Evolve screen (design/app.html, const WR): 40 generations, bb/100
+const WR = [-6.0,-5.8,-5.1,-5.6,-5.3,-5.0,-5.4,-4.6,-4.1,-3.6,-4.2,-3.5,-3.4,-2.0,-1.7,-2.1,-0.5,-0.1,0.1,0.4,
+            0.3,0.6,1.5,1.3,1.8,2.1,2.2,2.8,3.0,3.6,3.4,3.7,3.6,3.9,3.8,3.7,3.9,3.9,3.9,4.1];
+const X0 = 64, X1 = 1216, Y0 = 500, PX = 17;
+const pts = WR.map((v, i) => [X0 + i * (X1 - X0) / (WR.length - 1), Y0 - v * PX]);
+const d = pts.map((p, i) => (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' ');
+const [ex, ey] = pts[pts.length - 1];
+document.getElementById('c').innerHTML =
+  `<path d="${d} L${X1} 640 L${X0} 640 Z" fill="#d7f24a" fill-opacity=".07"/>` +
+  `<path d="${d}" fill="none" stroke="#d7f24a" stroke-width="4" stroke-linejoin="round" stroke-linecap="round"/>` +
+  `<line x1="${X0}" x2="${X1}" y1="${Y0}" y2="${Y0}" stroke="#4a5040"/>` +
+  `<text class="be" x="${X1}" y="${Y0 + 28}" text-anchor="end">break-even</text>` +
+  `<circle cx="${ex}" cy="${ey.toFixed(1)}" r="10" fill="#d7f24a" stroke="#0c0d0a" stroke-width="5"/>`;
+</script>
+</body>
+</html>

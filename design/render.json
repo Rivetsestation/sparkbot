@@ -1,0 +1,112 @@
+{
+  "_comment": "Run from the workspace root: python _design-system/render.py sparkbot-poker-auto-bot [job]  (or, inside the repo: python design/render.py . [job]). Run python design/marketing/gen_banner.py first if the banner changed.",
+  "jobs": [
+    {
+      "name": "shot-evolve",
+      "type": "png",
+      "src": "design/app.html#screen=evolve",
+      "out": "assets/screenshots/sparkbot-live-win-rate-chart.png",
+      "w": 1280,
+      "h": 800,
+      "scale": 2
+    },
+    {
+      "name": "shot-play",
+      "type": "png",
+      "src": "design/app.html#screen=play",
+      "out": "assets/screenshots/sparkbot-live-table-hand.png",
+      "w": 1280,
+      "h": 800,
+      "scale": 2
+    },
+    {
+      "name": "shot-bots",
+      "type": "png",
+      "src": "design/app.html#screen=bots",
+      "out": "assets/screenshots/sparkbot-player-type-profiles.png",
+      "w": 1280,
+      "h": 800,
+      "scale": 2
+    },
+    {
+      "name": "shot-match",
+      "type": "png",
+      "src": "design/app.html#screen=match",
+      "out": "assets/screenshots/sparkbot-results-by-player-type.png",
+      "w": 1280,
+      "h": 800,
+      "scale": 2
+    },
+    {
+      "name": "shot-editor",
+      "type": "png",
+      "src": "design/app.html#screen=editor",
+      "out": "assets/screenshots/sparkbot-bot-editor-style-sliders.png",
+      "w": 1280,
+      "h": 800,
+      "scale": 2
+    },
+    {
+      "name": "shot-settings",
+      "type": "png",
+      "src": "design/app.html#screen=settings",
+      "out": "assets/screenshots/sparkbot-settings-live-play.png",
+      "w": 1280,
+      "h": 800,
+      "scale": 2
+    },
+    {
+      "name": "gif-evolve",
+      "type": "gif",
+      "src": "design/app.html#screen=evolve&demo=evolve",
+      "out": "assets/gifs/sparkbot-win-rate-by-session.gif",
+      "w": 1280,
+      "h": 800,
+      "dur": 7000,
+      "fps": 15,
+      "out_w": 960
+    },
+    {
+      "name": "gif-play",
+      "type": "gif",
+      "src": "design/app.html#screen=play&demo=play",
+      "out": "assets/gifs/sparkbot-live-hand-demo.gif",
+      "w": 1280,
+      "h": 800,
+      "dur": 7000,
+      "fps": 15,
+      "out_w": 960
+    },
+    {
+      "name": "gif-editor",
+      "type": "gif",
+      "src": "design/app.html#screen=editor&demo=editor",
+      "out": "assets/gifs/sparkbot-style-sliders-demo.gif",
+      "w": 1280,
+      "h": 800,
+      "dur": 6000,
+      "fps": 15,
+      "out_w": 960
+    },
+    {
+      "name": "banner-png",
+      "type": "png",
+      "src": "design/marketing/banner.html",
+      "out": "assets/banner.png",
+      "w": 1280,
+      "h": 400,
+      "scale": 2,
+      "t": 6000,
+      "dur": 8000
+    },
+    {
+      "name": "social",
+      "type": "png",
+      "src": "design/marketing/social.html",
+      "out": "assets/social-preview.png",
+      "w": 1280,
+      "h": 640,
+      "scale": 1
+    }
+  ]
+}

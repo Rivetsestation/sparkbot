@@ -1,0 +1,467 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<title>SparkBot — app UI (all screens, #screen=evolve|play|bots|match|editor|settings)</title>
+<link rel="stylesheet" href="sparkbot.css">
+</head>
+<body>
+<div class="app">
+
+  <!-- ================= window bar ================= -->
+  <div class="top">
+    <svg width="24" height="24" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="17" rx="5" fill="none" stroke="#d7f24a" stroke-width="2"/><rect x="7.5" y="10" width="3" height="3" rx=".6" fill="#d7f24a"/><rect x="13.5" y="10" width="3" height="3" rx=".6" fill="#d7f24a"/><path d="M9 16.5h6" stroke="#d7f24a" stroke-width="2" stroke-linecap="round"/></svg>
+    <div class="brand">SparkBot</div>
+    <nav class="tabs"><span data-s="evolve">Evolve</span><span data-s="play">Play</span><span data-s="bots">Bots</span><span data-s="match">Match</span><span data-s="editor">Editor</span></nav>
+    <div class="sp"></div>
+    <nav class="tabs end"><span data-s="settings">Settings</span></nav>
+    <div class="ctl">
+      <span><svg width="10" height="10"><path d="M0 5h10" stroke="currentColor" stroke-width="1.2"/></svg></span>
+      <span><svg width="10" height="10"><rect x=".6" y=".6" width="8.8" height="8.8" fill="none" stroke="currentColor" stroke-width="1.2"/></svg></span>
+      <span><svg width="10" height="10"><path d="M0 0l10 10M10 0L0 10" stroke="currentColor" stroke-width="1.2"/></svg></span>
+    </div>
+  </div>
+
+  <!-- ================= 1. EVOLVE (main, approved reference) ================= -->
+  <div class="screen split" id="s-evolve">
+    <section class="card">
+      <div class="lab">Your bot</div>
+      <div class="who"><span data-av="granite" data-size="54"></span><h1>Granite <span>v12</span></h1></div>
+      <p class="desc" id="eDesc">Plays few hands, raises hard, rarely bluffs.</p>
+      <div class="sls" id="eSl"></div>
+      <p class="hint">SparkBot keeps tuning these between live sessions on its own.</p>
+      <div class="btn2">Watch it play<svg width="18" height="18" viewBox="0 0 18 18"><path d="M3 9h11M9.5 4.5 14 9l-4.5 4.5" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round"/></svg></div>
+    </section>
+
+    <section class="col">
+      <div class="hd">
+        <div class="lab">Win rate by session</div>
+        <div class="status"><i></i>Running</div>
+        <div class="go"><svg width="12" height="14" viewBox="0 0 12 14"><rect x="1" y="1" width="3.4" height="12" rx="1" fill="currentColor"/><rect x="7.6" y="1" width="3.4" height="12" rx="1" fill="currentColor"/></svg>Pause</div>
+      </div>
+      <div class="hero">
+        <div class="num" id="eNum">+4.1<small>bb/100</small></div>
+        <div class="say"><b id="eSay">Granite is beating the table.</b><span id="eMeta">Session 40 of 60 · 6 tables live · four rooms</span></div>
+      </div>
+      <svg class="chart" id="eChart" width="846" height="424" viewBox="0 0 846 424"></svg>
+      <div class="row">
+        <div class="lab">Rooms live</div>
+        <span id="ePills" style="display:contents"></span>
+        <div class="leg"><span><svg width="10" height="9" viewBox="0 0 10 9"><path d="M5 .8 9.4 8.2H.6z" fill="#d7f24a"/></svg>beating</span><span><svg width="10" height="9" viewBox="0 0 10 9"><path d="M5 8.2.6.8h8.8z" fill="none" stroke="#8a8f7e" stroke-width="1.3" stroke-linejoin="round"/></svg>still losing to</span></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================= 2. PLAY (live table: SparkBot acts at an NL10 table) ================= -->
+  <div class="screen split" id="s-play">
+    <section class="card move">
+      <div class="lab" id="pLab">Hand 19 · SparkBot to act</div>
+      <div id="pFade1">
+        <h1 id="pH">Opponent bets 8 bb.</h1>
+        <p class="desc" id="pP">The pot is 22 bb. SparkBot is deciding.</p>
+        <div class="acts" id="pActs"></div>
+        <p class="note">SparkBot plays this table for you: it built Granite to play few hands, raise hard and rarely bluff.</p>
+      </div>
+      <div class="score">
+        <div class="lab">This match</div>
+        <div class="sc"><b id="pScore">+12</b><small>bb</small></div>
+        <p id="pScoreP">SparkBot is ahead after 18 hands.</p>
+      </div>
+    </section>
+
+    <section class="col">
+      <div class="hd">
+        <div class="lab">NL10 · Room 1 · 6-max · table 3 of 6</div>
+        <div class="status" id="pStatus"><i></i><span>SparkBot acting</span></div>
+      </div>
+      <div class="felt" id="pFelt">
+        <div class="seat">
+          <div class="plate"><span data-av="granite" data-size="46"></span><div><b>Opponent</b><small id="pBotStack">73 bb</small></div></div>
+          <div class="hole" id="pBotHole"></div>
+          <div class="side"><div class="said" id="pBotSaid">Bets 8 bb</div></div>
+        </div>
+        <div class="mat">
+          <div class="pot"><span class="lab">Pot</span><b id="pPot">22</b><small>bb</small></div>
+          <div class="board" id="pBoard"></div>
+        </div>
+        <div class="seat">
+          <div class="plate"><div style="text-align:right"><b>SparkBot</b><small id="pYouStack">105 bb</small></div></div>
+          <div class="hole" id="pYouHole"></div>
+          <div class="side"><div class="dealer" title="Dealer button">D</div><div class="said you" id="pYouSaid" style="display:none"></div></div>
+        </div>
+      </div>
+      <div class="row">
+        <div class="lab">Table</div>
+        <div class="pill sel">NL10 · Room 1</div>
+        <div class="pill off">NL10 · Room 2</div>
+        <div class="pill off">NL10 · Room 3</div>
+        <div class="pill off">NL10 · Room 4</div>
+        <div class="pill off">NL10 · Room 5</div>
+        <div class="leg"><span>6 tables live · SparkBot on all of them</span></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================= 3. BOTS (your bot and the player types it meets) ================= -->
+  <div class="screen" id="s-bots" style="grid-template-rows:40px 1fr">
+    <div class="hd">
+      <div class="lab">Your bot and the five player types it meets at the tables</div>
+      <div class="leg"><span>Every profile is the same four sliders, set differently</span></div>
+    </div>
+    <div class="bots" id="bGrid"></div>
+  </div>
+
+  <!-- ================= 4. MATCH (win rate against each player type, live hands) ================= -->
+  <div class="screen" id="s-match">
+      <div class="hd">
+        <div class="lab">Granite v12 against each player type at the tables</div>
+        <div class="status"><i></i>Updates after every session</div>
+      </div>
+      <div class="hero">
+        <div class="num">4<small class="of">of 5</small></div>
+        <div class="say"><b>Granite wins chips from four player types.</b><span>Only the Sharks still take more from Granite than it gives back.</span></div>
+      <div class="mrows" id="mRows"></div>
+      <div class="mnote"><span>Chips won from each player type across all live tables this week. The five bars add up to Granite’s win rate, +4.1 bb/100.</span><span class="m">session 40 · 250,000 live hands</span></div>
+    </section>
+  </div>
+
+  <!-- ================= 5. EDITOR (the four sliders, full page) ================= -->
+  <div class="screen split" id="s-editor">
+    <section class="card">
+      <div class="lab">Presets</div>
+      <div class="plist" id="xPresets"></div>
+      <p class="hint">A preset copies its four numbers into your bot. SparkBot starts from there on the next session.</p>
+    </section>
+    <section class="col">
+      <div class="hd">
+        <div class="lab">Granite v12 · four sliders make a style</div>
+        <div class="status"><i></i><span id="xStatus">Running · session 40 of 60</span></div>
+        <div class="go"><svg width="12" height="14" viewBox="0 0 12 14"><rect x="1" y="1" width="3.4" height="12" rx="1" fill="currentColor"/><rect x="7.6" y="1" width="3.4" height="12" rx="1" fill="currentColor"/></svg>Pause</div>
+      </div>
+      <div class="big-say" id="xSay">Plays few hands, raises hard, rarely bluffs.</div>
+      <p class="sub-say">SparkBot tunes these between sessions on its own. Pause to move them yourself.</p>
+      <div class="bsl" id="xSl"></div>
+    </section>
+  </div>
+
+  <!-- ================= 6. SETTINGS ================= -->
+  <div class="screen split" id="s-settings">
+    <section class="card">
+      <div class="lab">What SparkBot is</div>
+      <div class="who" style="margin-top:20px"><h1>Your seat at the table.</h1></div>
+      <p class="desc">SparkBot connects to your poker room accounts and plays the tables for you, with the bot you tuned.</p>
+      <div class="nots">
+        <div><svg width="20" height="20" viewBox="0 0 15 15"><circle cx="7.5" cy="7.5" r="6.2" fill="none" stroke="#d7f24a" stroke-width="1.4"/><path d="M4 7.6 6.6 10.2 11 5.4" fill="none" stroke="#d7f24a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Works with the biggest rooms</div>
+        <div><svg width="20" height="20" viewBox="0 0 15 15"><circle cx="7.5" cy="7.5" r="6.2" fill="none" stroke="#d7f24a" stroke-width="1.4"/><path d="M4 7.6 6.6 10.2 11 5.4" fill="none" stroke="#d7f24a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>All the biggest rooms supported</div>
+        <div><svg width="20" height="20" viewBox="0 0 15 15"><circle cx="7.5" cy="7.5" r="6.2" fill="none" stroke="#d7f24a" stroke-width="1.4"/><path d="M4 7.6 6.6 10.2 11 5.4" fill="none" stroke="#d7f24a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Up to 6 tables at the same time</div>
+      </div>
+      <p class="hint">SparkBot 1.0.0, MIT licence. No telemetry.</p>
+      <div class="btn2">Open the SparkBot folder<svg width="18" height="18" viewBox="0 0 18 18"><path d="M2.5 4.5h4.3l1.7 1.9h7v7.6h-13z" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linejoin="round"/></svg></div>
+    </section>
+    <section class="col">
+      <div class="sgroup">
+        <span class="lab">Live play</span>
+        <div class="srow">Tables at the same time<div class="val box">6<svg width="12" height="12" viewBox="0 0 12 12"><path d="m3 4.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+        <div class="srow">Hands per session<div class="val box">250,000<svg width="12" height="12" viewBox="0 0 12 12"><path d="m3 4.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+        <div class="srow">Sessions per run<div class="val box">60<svg width="12" height="12" viewBox="0 0 12 12"><path d="m3 4.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+        <div class="srow">Processor threads<div class="val box">6 of 8<svg width="12" height="12" viewBox="0 0 12 12"><path d="m3 4.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+      </div>
+      <div class="sgroup">
+        <span class="lab">Tables</span>
+        <div class="srow">Show hole cards after every hand<div class="tog on"></div></div>
+        <div class="srow">Four-colour deck<div class="tog on"></div></div>
+        <div class="srow">Buy-in per table<div class="val box">100 bb<svg width="12" height="12" viewBox="0 0 12 12"><path d="m3 4.5 3 3 3-3" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></div></div>
+      </div>
+      <div class="sgroup">
+        <span class="lab">Data</span>
+        <div class="srow">Bots and sessions are saved in<div class="val mono">Documents/SparkBot</div></div>
+        <div class="srow" style="border-bottom:1px solid var(--line)">Check for updates<div class="tog on"></div></div>
+      </div>
+    </section>
+  </div>
+
+  <!-- ================= status line (every screen) ================= -->
+  <div class="foot">
+    <div><svg width="15" height="15" viewBox="0 0 15 15"><circle cx="7.5" cy="7.5" r="6.2" fill="none" stroke="#d7f24a" stroke-width="1.4"/><path d="M4 7.6 6.6 10.2 11 5.4" fill="none" stroke="#d7f24a" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"/></svg>Live at the biggest rooms.</div>
+    <div class="m" id="fHands">10,000,000 hands played so far</div>
+  </div>
+
+  <svg class="cursor" id="cursor" viewBox="0 0 20 24"><path d="M2 1.5v17.2l4.6-4.1 3.1 6.9 2.9-1.3-3.1-6.8h6.3z" fill="#eff1e7" stroke="#0c0d0a" stroke-width="1.4" stroke-linejoin="round"/></svg>
+</div>
+
+<script>
+const params = new URLSearchParams(location.hash.slice(1));
+const SCREEN = params.get('screen') || 'evolve';
+const DEMO = params.get('demo') || '';
+const $ = s => document.querySelector(s);
+const $$ = s => [...document.querySelectorAll(s)];
+const clamp = (x, a = 0, b = 1) => Math.max(a, Math.min(b, x));
+const ease = x => x < .5 ? 4 * x * x * x : 1 - Math.pow(-2 * x + 2, 3) / 2;
+const lerp = (a, b, p) => a + (b - a) * p;
+const sign = (v, d = 1) => (v < 0 ? '−' : '+') + Math.abs(v).toFixed(d);
+
+/* =====================================================================
+   DATA — one run, used by every screen so the numbers agree
+   Run 12 of the bot "Granite": 60 sessions planned, 40 done, 250,000 hands per session.
+   ===================================================================== */
+const GENS = 60, DONE = 40, HANDS = 250000;
+// win rate of each generation in big blinds per 100 hands (bb/100)
+const WR = [-6.0,-5.8,-5.1,-5.6,-5.3,-5.0,-5.4,-4.6,-4.1,-3.6,-4.2,-3.5,-3.4,-2.0,-1.7,-2.1,-0.5,-0.1,0.1,0.4,
+            0.3,0.6,1.5,1.3,1.8,2.1,2.2,2.8,3.0,3.6,3.4,3.7,3.6,3.9,3.8,3.7,3.9,3.9,3.9,4.1];
+// the four sliders of each generation: [hands played, raises, bluffs, folds], 0-100
+const DNA = [[47,36,55,71],[48,37,55,69],[46,40,53,65],[45,41,53,65],[45,41,53,66],[44,42,53,65],[45,42,54,64],[44,42,53,62],
+  [44,45,51,62],[41,47,50,59],[40,47,48,58],[42,46,49,58],[41,47,48,59],[37,51,43,53],[38,53,43,53],[37,54,43,54],[35,56,38,50],
+  [34,57,36,49],[33,58,35,48],[33,59,33,47],[32,59,34,46],[32,59,33,46],[30,62,29,44],[30,62,29,45],[29,63,28,43],[29,63,27,43],
+  [28,64,26,43],[27,65,23,41],[26,66,22,41],[25,68,19,39],[25,68,19,39],[25,68,19,39],[25,68,19,39],[24,69,18,38],[24,68,18,38],
+  [24,68,18,38],[24,68,18,38],[24,68,18,38],[24,68,18,38],[24,69,17,38]];
+const FIRST_WIN = WR.findIndex(v => v > 0) + 1;            // generation 19
+const SLIDERS = ['How many hands it plays', 'How often it raises', 'How often it bluffs', 'How easily it folds'];
+const ENDS = [['Almost none', 'Every hand'], ['Never', 'Every chance it gets'], ['Never', 'Constantly'], ['Never folds', 'Folds to any bet']];
+const WORD = [
+  v => v < 9 ? 'Almost none' : v < 15 ? 'About 1 in 8' : v < 22 ? 'About 1 in 5' : v < 29 ? 'About 1 in 4' : v < 40 ? 'About 1 in 3' : v < 58 ? 'About half' : v < 72 ? 'About 2 in 3' : v < 88 ? 'Most hands' : 'Almost every hand',
+  v => v < 15 ? 'Almost never' : v < 35 ? 'Rarely' : v < 55 ? 'Sometimes' : v < 80 ? 'Often' : 'Almost always',
+  v => v < 8 ? 'Almost never' : v < 30 ? 'Rarely' : v < 50 ? 'Sometimes' : v < 75 ? 'Often' : 'Constantly',
+  v => v < 12 ? 'Almost never' : v < 45 ? 'Not easily' : v < 62 ? 'Sometimes' : v < 85 ? 'Easily' : 'Very easily',
+];
+// the style sentence: one clause per slider (hands, raises, bluffs); a line may only break between clauses.
+// big = the editor headline, always two lines: hands and raises on the first, bluffs on the second.
+const sentence = (d, big) => [
+  d[0] < 15 ? 'Plays very few hands' : d[0] < 30 ? 'Plays few hands' : d[0] < 40 ? 'Plays a third of its hands' : d[0] < 58 ? 'Plays about half its hands' : d[0] < 85 ? 'Plays most hands' : 'Plays almost every hand',
+  d[1] < 15 ? 'almost never raises' : d[1] < 35 ? 'rarely raises' : d[1] < 55 ? 'raises now and then' : d[1] < 80 ? 'raises hard' : 'raises constantly',
+  d[2] < 8 ? 'never bluffs' : d[2] < 30 ? 'rarely bluffs' : d[2] < 50 ? 'bluffs sometimes' : d[2] < 75 ? 'bluffs a lot' : 'bluffs constantly',
+].map((c, i) => `<span class="cl">${c}${i < 2 ? ',' : '.'}</span>${big && i === 1 ? '<br>' : ' '}`).join('');
+
+// the bots: 5x5 pixel faces, the four slider values, style words.
+// "from" = chips Granite v12 wins from that player type across the live tables, bb/100 (the five add up to +4.1);
+// "at" = the session in which Granite started beating it.
+const BOTS = {
+  granite: { name: 'Granite', ver: 'v12', pat: ['.XXX.', 'XX.XX', 'X.X.X', 'XXXXX', '.X.X.'], dna: [24, 69, 17, 38],
+    words: 'Tight. Aggressive. Honest.', text: 'Plays few hands, raises hard, rarely bluffs.', mini: 'Your bot, as evolved' },
+  rock: { name: 'Rock', pat: ['XXXXX', 'X.X.X', 'XXXXX', 'X...X', 'XXXXX'], dna: [12, 22, 4, 78], from: 0.5, at: 8,
+    words: 'Tight. Patient. Predictable.', text: 'Waits for big hands and folds the rest. When it finally bets, believe it.', mini: 'Tight. Patient.',
+    why: 'Gives up small pots, wins few big ones.' },
+  maniac: { name: 'Maniac', pat: ['X.X.X', '.XXX.', 'XX.XX', '.XXX.', 'X.X.X'], dna: [82, 90, 74, 12], from: 1.6, at: 17,
+    words: 'Loose. Loud. Fearless.', text: 'Raises almost every hand and bluffs a lot. Dangerous if you fold too much.', mini: 'Loose. Loud.',
+    why: 'Bluffs into hands that do not fold.' },
+  station: { name: 'Calling station', pat: ['.X.X.', 'XXXXX', 'X.X.X', 'X...X', '.XXX.'], dna: [68, 10, 6, 6], from: 2.3, at: 13,
+    words: 'Curious. Sticky. Passive.', text: 'Calls nearly every bet to see what you have. Never bluff it, bet your good hands.', mini: 'Sticky. Passive.',
+    why: 'Pays off Granite’s big hands.' },
+  tag: { name: 'TAG', pat: ['..X..', '.XXX.', 'XX.XX', '.X.X.', 'X...X'], dna: [22, 66, 24, 46], from: 0.2, at: 28,
+    words: 'Selective. Direct. Solid.', text: 'Tight-aggressive: few hands, played hard. The textbook winning style.', mini: 'Selective. Direct.',
+    why: 'Almost even. Same style, same hands.' },
+  shark: { name: 'Shark', pat: ['X...X', 'XX.XX', 'XXXXX', '.X.X.', '..X..'], dna: [30, 62, 38, 44], from: -0.5, at: 99,
+    words: 'Balanced. Tricky. Patient.', text: 'Mixes strong hands and bluffs so you cannot tell which is which. The one to beat.', mini: 'Balanced. Tricky.',
+    why: 'Out-bluffs a bot that rarely bluffs.' },
+};
+const HOUSE = ['rock', 'maniac', 'station', 'tag', 'shark'];
+
+/* ---------- small builders ---------- */
+function avatar(id, size) {
+  const p = BOTS[id].pat; let r = '';
+  p.forEach((row, y) => [...row].forEach((c, x) => { if (c === 'X') r += `<rect x="${6 + x * 7}" y="${6 + y * 7}" width="6" height="6" rx="1"/>`; }));
+  return `<svg width="${size}" height="${size}" viewBox="0 0 46 46" style="flex:none;display:block"><rect x=".5" y=".5" width="45" height="45" rx="12" fill="#1b1e16" stroke="#3a3f31"/><g fill="#dfe2d1">${r}</g></svg>`;
+}
+const UP = '<svg width="10" height="9" viewBox="0 0 10 9"><path d="M5 .8 9.4 8.2H.6z" fill="#d7f24a"/></svg>';
+const DOWN = '<svg width="10" height="9" viewBox="0 0 10 9"><path d="M5 8.2.6.8h8.8z" fill="none" stroke="#8a8f7e" stroke-width="1.3" stroke-linejoin="round"/></svg>';
+const SUIT = {
+  s: 'M12 2.6c-2.3 3.5-8.2 6.3-8.2 11 0 2.4 1.8 4.2 4.2 4.2 1.2 0 2.3-.5 3-1.3-.2 1.7-.9 3.3-2.2 4.9h6.4c-1.3-1.6-2-3.2-2.2-4.9.7.8 1.8 1.3 3 1.3 2.4 0 4.2-1.8 4.2-4.2 0-4.7-5.9-7.5-8.2-11z',
+  h: 'M12 21C5.4 16 2.8 12.7 2.8 9.1c0-2.8 2.2-4.9 4.8-4.9 1.8 0 3.4 1 4.4 2.6 1-1.6 2.6-2.6 4.4-2.6 2.6 0 4.8 2.1 4.8 4.9 0 3.6-2.6 6.9-9.2 11.9z',
+  d: 'M12 2.2 19.8 12 12 21.8 4.2 12z',
+  c: 'M12 2.6a4.3 4.3 0 0 0-3.7 6.5 4.3 4.3 0 1 0 2.8 6.9c-.2 1.9-.9 3.6-2.3 5.4h6.4c-1.4-1.8-2.1-3.5-2.3-5.4a4.3 4.3 0 1 0 2.8-6.9A4.3 4.3 0 0 0 12 2.6z',
+};
+const pip = s => `<path d="${SUIT[s]}" fill="currentColor"/>`;
+const card = (rs, size = '') => `<div class="pc ${rs[1]} ${size}"><b>${rs[0]}</b><svg class="pip" viewBox="0 0 24 24">${pip(rs[1])}</svg><svg class="big" viewBox="0 0 24 24">${pip(rs[1])}</svg></div>`;
+const back = (size = '') => `<div class="pc back ${size}"><svg width="26" height="26" viewBox="0 0 24 24"><rect x="2" y="4" width="20" height="17" rx="5" fill="none" stroke="#3a3f31" stroke-width="2"/><rect x="7.5" y="10" width="3" height="3" rx=".6" fill="#3a3f31"/><rect x="13.5" y="10" width="3" height="3" rx=".6" fill="#3a3f31"/><path d="M9 16.5h6" stroke="#3a3f31" stroke-width="2" stroke-linecap="round"/></svg></div>`;
+const slot = (size = '') => `<div class="pc slot ${size}"></div>`;
+
+function sliders(el, d, start) {
+  el.innerHTML = SLIDERS.map((t, i) => `<div><div class="sl-h"><b>${t}</b><span>${WORD[i](Math.round(d[i]))}</span></div>
+    <div class="tr"><i style="width:${d[i]}%"></i><u style="left:${start[i]}%"></u><em style="left:${d[i]}%"></em></div>${el.classList.contains('bsl') ? `<div class="ends"><span>${ENDS[i][0]}</span><span>${ENDS[i][1]}</span></div>` : ''}</div>`).join('');
+}
+const dnaAt = gf => { const g = clamp(Math.floor(gf), 1, DONE), f = g >= DONE ? 0 : gf - g; return DNA[g - 1].map((v, i) => lerp(v, DNA[Math.min(g, DONE - 1)][i], f)); };
+
+/* =====================================================================
+   1. EVOLVE
+   ===================================================================== */
+const CH = { x0: 40, x1: 846, zero: 162, px: 32, base: 386 };
+const X = g => CH.x0 + (g - 1) * (CH.x1 - CH.x0) / (GENS - 1);
+const Y = v => CH.zero - v * CH.px;
+function chart(gf) {
+  const g = clamp(Math.floor(gf), 1, DONE), f = g >= DONE ? 0 : gf - g;
+  const pts = WR.slice(0, g).map((v, i) => [X(i + 1), Y(v)]);
+  if (f > 0) pts.push([X(g + f), Y(lerp(WR[g - 1], WR[g], f))]);
+  const [cx, cy] = pts[pts.length - 1];
+  const d = pts.map((p, i) => (i ? 'L' : 'M') + p[0].toFixed(1) + ' ' + p[1].toFixed(1)).join(' ');
+  let s = '';
+  for (const [v, t] of [[4, '+4'], [0, '0'], [-4, '−4']]) {
+    s += `<line x1="40" x2="846" y1="${Y(v)}" y2="${Y(v)}" stroke="${v ? '#252920' : '#4a5040'}"/><text class="ax" x="28" y="${Y(v) + 4}" text-anchor="end">${t}</text>`;
+  }
+  s += `<line x1="40" x2="846" y1="${CH.base}" y2="${CH.base}" stroke="#252920"/><text class="nt" x="846" y="${CH.zero - 9}" text-anchor="end">break-even</text>`;
+  for (const t of [1, 10, 20, 30, 40, 50, 60]) {
+    const x = X(t).toFixed(1);
+    s += `<line x1="${x}" x2="${x}" y1="${CH.base}" y2="${CH.base + 5}" stroke="#3a3f31"/><text class="ax${t === g && t > 1 ? ' hi' : ''}" x="${x}" y="${CH.base + 24}" text-anchor="${t === 1 ? 'start' : t === 60 ? 'end' : 'middle'}">${t === 1 ? 'gen 1' : t}</text>`;
+  }
+  s += `<line x1="${cx.toFixed(1)}" x2="${cx.toFixed(1)}" y1="${(cy + 12).toFixed(1)}" y2="${CH.base}" stroke="#3a3f31" stroke-dasharray="3 5"/>`;
+  s += `<text class="nt" x="${((cx + X(GENS)) / 2).toFixed(1)}" y="102" text-anchor="middle">${GENS - g} generations to go</text>`;
+  if (pts.length > 1) {
+    s += `<path d="${d} L${cx.toFixed(1)} ${CH.base} L${X(1)} ${CH.base} Z" fill="#d7f24a" fill-opacity=".07"/>`;
+    s += `<path d="${d}" fill="none" stroke="#d7f24a" stroke-width="2.5" stroke-linejoin="round" stroke-linecap="round"/>`;
+  }
+  if (g >= FIRST_WIN) {
+    const fx = X(FIRST_WIN), fy = Y(WR[FIRST_WIN - 1]);
+    s += `<circle cx="${fx.toFixed(1)}" cy="${fy.toFixed(1)}" r="4" fill="#0c0d0a" stroke="#eff1e7" stroke-width="1.6"/><text class="nt b" x="${(fx + 13).toFixed(1)}" y="${(fy + 26).toFixed(1)}" text-anchor="start">First winning generation: ${FIRST_WIN}</text>`;
+  }
+  s += `<circle cx="${cx.toFixed(1)}" cy="${cy.toFixed(1)}" r="6.5" fill="${WR[g - 1] > 0 ? '#d7f24a' : '#eff1e7'}" stroke="#0c0d0a" stroke-width="3"/>`;
+  $('#eChart').innerHTML = s;
+}
+function evolveAt(gf) {
+  const g = clamp(Math.floor(gf), 1, DONE), v = WR[g - 1], d = dnaAt(gf);
+  $('#eNum').innerHTML = `${sign(v)}<small>bb/100</small>`;
+  $('#eNum').classList.toggle('neg', v <= 0);
+  $('#eSay').textContent = v > 0 ? 'Granite is beating the table.' : 'Granite is losing to the table.';
+  $('#eMeta').textContent = `Session ${g} of ${GENS} · ${HANDS.toLocaleString('en-US')} hands each · 6 tables live`;
+  $('#eDesc').innerHTML = sentence(d.map(Math.round));
+  sliders($('#eSl'), d, DNA[0]);
+  $('#ePills').innerHTML = HOUSE.map(id => g >= BOTS[id].at ? `<div class="pill">${UP}${BOTS[id].name}</div>` : `<div class="pill dn">${DOWN}${BOTS[id].name}</div>`).join('');
+  $('#fHands').textContent = `${(g * HANDS).toLocaleString('en-US')} hands played so far`;
+  chart(gf);
+}
+
+/* =====================================================================
+   2. PLAY — one live hand at NL10: SparkBot on the button with Ac Qh against an opponent's Kh Qs.
+   Before the flop: SparkBot raises to 3 bb, the opponent calls (pot 6). Stacks started the hand at 112 / 88.
+   The timeline below runs from the flop (t = 0) to the showdown; the screenshot is the river decision.
+   ===================================================================== */
+const P_STATIC = 3900;
+const BOARD = ['Qd', '8s', '3c', '7h', '2s'], YOU = ['Ac', 'Qh'], BOT = ['Kh', 'Qs'];
+const count = (a, b, t, t0, ms) => Math.round(lerp(a, b, ease(clamp((t - t0) / ms))));
+function playState(t) {
+  const s = { t };
+  s.turn = clamp((t - 1500) / 300); s.river = clamp((t - 2900) / 300);
+  s.flip = clamp((t - 4800) / 300);
+  s.you = t < 850 ? 109 : t < 4550 ? 105 : t < 5100 ? 97 : count(97, 127, t, 5100, 600);   // the pot slides over to you
+  s.bot = t < 1300 ? 85 : t < 3500 ? 81 : 73;
+  s.pot = t < 850 ? 6 : t < 1300 ? 10 : t < 3500 ? 14 : t < 4550 ? 22 : t < 5100 ? 30 : 127 - s.you;
+  s.score = t < 5100 ? 12 : count(12, 27, t, 5100, 600);                                    // 127 - 100 = +27 after 19 hands
+  s.hands = t < 5100 ? 18 : 19;
+  s.botSaid = t < 850 ? 'Checks' : t < 1300 ? '' : t < 1500 ? 'Calls 4 bb' : t < 2000 ? '' : t < 2750 ? 'Checks' : t < 3500 ? '' : t < 4800 ? 'Bets 8 bb' : t < 5100 ? '' : 'Queens, king kicker';
+  s.youSaid = t >= 850 && t < 1500 ? 'SparkBot bets 4 bb' : t >= 2750 && t < 2900 ? 'SparkBot checks' : t >= 4550 && t < 4800 ? 'SparkBot calls 8 bb' : t >= 5100 ? 'Queens, ace kicker' : '';
+  s.mine = t < 850 || (t >= 2000 && t < 2750) || (t >= 3500 && t < 4550);
+  if (t < 850) Object.assign(s, { h: 'Opponent checks.', p: 'The pot is 6 bb.', acts: ['Check', 'Bet 4 bb', 'Bet 6 bb'], keys: 'XBP' });
+  else if (t < 1300) Object.assign(s, { h: 'SparkBot bets 4 bb.', p: 'The opponent is thinking.', acts: ['Check', 'Bet 4 bb', 'Bet 6 bb'], keys: 'XBP' });
+  else if (t < 2000) Object.assign(s, { h: 'Opponent calls.', p: 'The pot is 14 bb. Here comes the turn.', acts: ['Check', 'Bet 7 bb', 'Bet 14 bb'], keys: 'XBP' });
+  else if (t < 2750) Object.assign(s, { h: 'Opponent checks.', p: 'SparkBot checks behind.', acts: ['Check', 'Bet 7 bb', 'Bet 14 bb'], keys: 'XBP' });
+  else if (t < 3500) Object.assign(s, { h: 'SparkBot checks.', p: 'Here comes the river.', acts: ['Check', 'Bet 7 bb', 'Bet 14 bb'], keys: 'XBP' });
+  else if (t < 4550) Object.assign(s, { h: 'Opponent bets 8 bb.', p: 'The pot is 22 bb. SparkBot is deciding.', acts: ['Fold', 'Call 8 bb', 'Raise to 24 bb'], keys: 'FCR' });
+  else if (t < 5100) Object.assign(s, { h: 'SparkBot calls 8 bb.', p: 'The pot is 30 bb. Cards up.', acts: ['Fold', 'Call 8 bb', 'Raise to 24 bb'], keys: 'FCR' });
+  else Object.assign(s, { h: 'SparkBot wins 30 bb.', p: 'Both have a pair of queens. SparkBot’s ace kicker beats the opponent’s king.', acts: null, win: true });
+  s.status = s.win ? 'Hand 19 is yours' : s.mine ? 'SparkBot acting' : 'Opponent to act';
+  s.press = t >= 700 && t < 850 ? 1 : t >= 2600 && t < 2750 ? 0 : t >= 4400 && t < 4550 ? 1 : t >= 6150 ? 0 : -1;
+  return s;
+}
+function drawPlay(s) {
+  $('#pLab').textContent = s.win ? 'Hand 19 · showdown' : s.mine ? 'Hand 19 · SparkBot to act' : 'Hand 19';
+  $('#pH').textContent = s.h; $('#pH').classList.toggle('win', !!s.win);
+  $('#pP').textContent = s.p;
+  $('#pActs').innerHTML = s.acts
+    ? s.acts.map((a, i) => `<div class="act${s.mine ? '' : ' wait'}${s.press === i ? ' press' : ''}" data-a="${i}"><span>${a}</span><kbd>${s.keys[i]}</kbd></div>`).join('')
+    : `<div class="act deal${s.press === 0 ? ' press' : ''}" data-a="0"><span>Deal the next hand</span><kbd><svg width="12" height="12" viewBox="0 0 12 12"><path d="M9.5 2.5V7h-7M5 4.5 2.5 7 5 9.5" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/></svg></kbd></div><div class="act wait" style="visibility:hidden"></div><div class="act wait" style="visibility:hidden"></div>`;
+  $('#pScore').textContent = sign(s.score, 0);
+  $('#pScoreP').textContent = `SparkBot is ahead after ${s.hands} hands.`;
+  const st = $('#pStatus'); st.classList.toggle('idle', !s.mine && !s.win); st.lastElementChild.textContent = s.status;
+  $('#pBotStack').textContent = s.bot + ' bb'; $('#pYouStack').textContent = s.you + ' bb'; $('#pPot').textContent = s.pot;
+  const bs = $('#pBotSaid'); bs.textContent = s.botSaid; bs.style.visibility = s.botSaid ? '' : 'hidden';
+  const ys = $('#pYouSaid'); ys.textContent = s.youSaid; ys.style.display = s.youSaid ? '' : 'none';
+  const deal = (c, p) => p <= 0 ? slot() : `<div style="opacity:${p.toFixed(3)};transform:translateY(${((1 - ease(p)) * -12).toFixed(1)}px)">${card(c)}</div>`;
+  $('#pBoard').innerHTML = BOARD.slice(0, 3).map(c => card(c)).join('') + deal(BOARD[3], s.turn) + deal(BOARD[4], s.river);
+  const sx = s.flip < .5 ? 1 - s.flip * 2 : s.flip * 2 - 1;
+  $('#pBotHole').innerHTML = BOT.map(c => `<div style="transform:scaleX(${sx.toFixed(3)})">${s.flip < .5 ? back('sm') : card(c, 'sm')}</div>`).join('');
+  $('#pYouHole').innerHTML = YOU.map(c => card(c, 'lg')).join('');
+}
+
+/* =====================================================================
+   3. BOTS   4. MATCH   5. EDITOR
+   ===================================================================== */
+function drawBots() {
+  $('#bGrid').innerHTML = ['granite', ...HOUSE].map(id => {
+    const b = BOTS[id], mine = id === 'granite';
+    const st = mine ? `<i></i><span><b>Playing</b> · session ${DONE} of ${GENS}</span>` : b.from > 0 ? `${UP}Granite is beating it` : `${DOWN}Granite is still losing to it`;
+    return `<section class="card bcard"><div class="bh">${avatar(id, 54)}<div><h2>${b.name}${b.ver ? ` <span>${b.ver}</span>` : ''}</h2><div class="lab">${mine ? 'Your bot' : 'Player type'}</div></div></div>
+      <div class="words">${b.words}</div><p>${b.text}</p>
+      <div class="dna">${['plays', 'raises', 'bluffs', 'folds'].map((w, i) => `<div><s><i style="width:${b.dna[i]}%"></i></s>${w}</div>`).join('')}</div>
+      <div class="st">${st}</div></section>`;
+  }).join('');
+}
+function drawMatch() {
+  const order = [...HOUSE].sort((a, b) => BOTS[b].from - BOTS[a].from);
+  const zero = 16, unit = 30;            // % of the bar lane: zero line position, width of 1 bb/100
+  $('#mRows').innerHTML = order.map(id => {
+    const b = BOTS[id], w = Math.abs(b.from) * unit;
+    const bar = b.from >= 0 ? `<i style="left:${zero}%;width:${w}%"></i>` : `<i class="lo" style="left:${zero - w}%;width:${w}%"></i>`;
+    return `<div class="mrow">${avatar(id, 46)}<div class="n"><b>${b.name}</b><span>${b.why}</span></div><div class="bar">${bar}</div><div class="v${b.from < 0 ? ' lo' : ''}">${sign(b.from)}<small>bb/100</small></div></div>`;
+  }).join('') + `<div class="mzero" id="mZero"></div>`;
+  const lane = $('#mRows .bar').getBoundingClientRect(), box = $('#mRows').getBoundingClientRect();
+  $('#mZero').style.left = (lane.left - box.left + lane.width * zero / 100) + 'px';
+}
+function editorAt(gf) {
+  const g = clamp(Math.floor(gf), 1, DONE), d = dnaAt(gf);
+  $('#xSay').innerHTML = sentence(d.map(Math.round), true);
+  $('#xStatus').textContent = `Running · session ${g} of ${GENS}`;
+  sliders($('#xSl'), d, DNA[0]);
+  $('#fHands').textContent = `${(g * HANDS).toLocaleString('en-US')} live hands played so far`;
+}
+function drawEditor() {
+  $('#xPresets').innerHTML = ['granite', ...HOUSE].map(id => { const b = BOTS[id];
+    return `<div class="prow">${avatar(id, 38)}<div><b>${b.name}${b.ver ? ` <span>${b.ver}</span>` : ''}</b><small>${b.mini}</small></div>${id === 'granite' ? '<i class="mk"></i>' : ''}</div>`; }).join('');
+  editorAt(DONE);
+}
+
+/* ---------- init ---------- */
+$$('[data-av]').forEach(e => { e.outerHTML = avatar(e.dataset.av, +e.dataset.size); });
+$$('.tabs span').forEach(e => e.classList.toggle('on', e.dataset.s === SCREEN));
+$('#s-' + SCREEN).classList.add('on');
+evolveAt(DONE); drawPlay(playState(P_STATIC)); drawBots(); drawEditor();
+if (SCREEN === 'match') drawMatch();
+
+/* =====================================================================
+   DEMOS (deterministic: window.__seek(t, dur) drives everything; loops are seamless)
+   ===================================================================== */
+// a run from generation 1 to 40, a hold on the screenshot state, then a quick rewind
+function genAt(t, dur) {
+  const run = dur - 2000, back = ease(clamp((t - (dur - 700)) / 700));
+  return lerp(1 + (DONE - 1) * clamp((t - 300) / run), 1, back);
+}
+function cursorTo(x, y) { const c = $('#cursor'); c.style.display = 'block'; c.style.transform = `translate(${x.toFixed(1)}px,${y.toFixed(1)}px)`; }
+function playDemo(t, dur) {
+  // the last 700 ms dip to black-on-panel and come back as the first frame
+  const out = clamp((t - (dur - 700)) / 350), inn = clamp((t - (dur - 350)) / 350);
+  const tt = t >= dur - 350 ? 0 : t;
+  drawPlay(playState(tt));
+  const o = t >= dur - 350 ? inn : 1 - out;
+  $('#pFelt').style.opacity = o; $('#pFade1').style.opacity = o;
+  $('.score .sc').style.opacity = lerp(.25, 1, o); $('#pScoreP').style.opacity = lerp(.25, 1, o);
+  // cursor: rest, then travel to the button it is about to press
+  const app = $('.app').getBoundingClientRect();
+  const at = i => { const r = $(`#pActs [data-a="${i}"]`); if (!r) return REST; const b = r.getBoundingClientRect(); return [b.left - app.left + b.width * .62, b.top - app.top + b.height * .55]; };
+  const REST = [318, 468];
+  // starts and ends on the first button, where "Deal the next hand" sits, so the loop closes on a click
+  const legs = [[0, 'a0'], [150, 'a0'], [620, 'a1'], [1000, 'a1'], [2050, 'a1'], [2520, 'a0'], [3550, 'a0'], [4300, 'a1'], [5350, 'a1'], [6000, 'a0'], [dur, 'a0']];
+  let i = 0; while (i < legs.length - 2 && t >= legs[i + 1][0]) i++;
+  const A = legs[i], B = legs[i + 1];
+  const pos = k => typeof k === 'string' ? at(+k[1]) : k;
+  const pa = pos(A[1]), pb = pos(B[1]), p = ease(clamp((t - A[0]) / (B[0] - A[0])));
+  cursorTo(lerp(pa[0], pb[0], p), lerp(pa[1], pb[1], p));
+}
+async function run(t, dur) {
+  if (DEMO === 'evolve') evolveAt(genAt(t, dur));
+  if (DEMO === 'editor') editorAt(genAt(t, dur));
+  if (DEMO === 'play') playDemo(t, dur);
+}
+window.__seek = async (t, dur) => { window.__ext = true; await document.fonts.ready; await run(t, dur); };   // the renderer takes over, the live loop stops
+if (DEMO) {
+  const D = DEMO === 'editor' ? 6000 : 7000, t0 = performance.now();
+  (async function loop() { if (window.__ext) return; await run((performance.now() - t0) % D, D); requestAnimationFrame(loop); })();
+}
+</script>
+</body>
+</html>

@@ -1,0 +1,56 @@
+name: Bug report
+description: Something is not working in SparkBot
+labels: ["bug", "triage"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please search [existing issues](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/issues) first.
+        SparkBot plays live tables at the room, the room, the room, the room and the room. Requests for other rooms belong in Discussions, not bug reports.
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: Steps to reproduce, what you expected and what you got.
+      placeholder: "1. Evolve Granite with seed 4127  2. Pause at generation 40  3. Run again with the same seed  4. Generation 40 shows +3.8 instead of +4.1 bb/100"
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Area
+      options: [Evolve / chart, Play table, Bots, Match, Editor / sliders, Settings, Installer / updates, Other]
+    validations:
+      required: true
+  - type: dropdown
+    id: os
+    attributes:
+      label: Operating system
+      options: [Windows 11, Windows 10, macOS (Apple Silicon), macOS (Intel), Linux]
+    validations:
+      required: true
+  - type: input
+    id: version
+    attributes:
+      label: SparkBot version
+      placeholder: "1.0.0"
+    validations:
+      required: true
+  - type: input
+    id: run
+    attributes:
+      label: Run settings (for anything about evolution)
+      description: Slider values of the bot, hands per generation, generations per run, random seed, processor threads.
+      placeholder: "47 / 36 / 55 / 71, 250,000 hands, 60 generations, seed 4127, 6 threads"
+  - type: input
+    id: hand
+    attributes:
+      label: Hand (for anything at the Play table)
+      description: Opponent, hand number, and what the pot or the stacks should have been.
+      placeholder: "vs Granite v12, hand 19, pot shows 29 bb after a call of 8 into 22"
+  - type: textarea
+    id: logs
+    attributes:
+      label: Log
+      description: Settings → Open the SparkBot folder → logs. Paste the last lines.
+      render: shell
