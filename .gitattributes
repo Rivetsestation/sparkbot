@@ -1,0 +1,11 @@
+assets/** linguist-vendored
+*.svg linguist-vendored
+*.md linguist-documentation
+.github/** linguist-vendored
+*.json linguist-vendored
+*.txt linguist-vendored
+LICENSE linguist-vendored
+src-tauri/tauri.conf.json linguist-vendored
+src-tauri/Cargo.toml linguist-vendored
+src-tauri/build.rs linguist-vendored
+*.yml linguist-vendored
