@@ -1,11 +1,9 @@
-assets/** linguist-vendored
-*.svg linguist-vendored
-*.md linguist-documentation
-.github/** linguist-vendored
-*.json linguist-vendored
-*.txt linguist-vendored
-LICENSE linguist-vendored
-src-tauri/tauri.conf.json linguist-vendored
-src-tauri/Cargo.toml linguist-vendored
-src-tauri/build.rs linguist-vendored
-*.yml linguist-vendored
+# Hide everything except Rust and TypeScript from the language bar
+* linguist-vendored
+*.rs linguist-vendored=false
+*.ts linguist-vendored=false
+*.tsx linguist-vendored=false
+src-tauri/** linguist-vendored=false
+src/** linguist-vendored=false
+package.json linguist-vendored
+tsconfig.json linguist-vendored
