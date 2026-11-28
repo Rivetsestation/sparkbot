@@ -374,7 +374,7 @@ En tu propio disco, en la carpeta SparkBot dentro de Documentos. Los bots son ar
 <a id="built-with"></a>
 ## Hecho con
 
-[Tauri 2](https://tauri.app) para el shell de escritorio, **Rust** para el motor de mesas y el bucle de ajuste (todos los núcleos del procesador, sin tarjeta gráfica), **SQLite** para bots y corridas, TypeScript para la interfaz. El código fuente de diseño de cada pantalla está en [`design/`](design/DESIGN.md).
+[Tauri 2](https://tauri.app) para el shell de escritorio, **Rust** para el motor de mesas y el bucle de ajuste (todos los núcleos del procesador, sin tarjeta gráfica), **SQLite** para bots y corridas, TypeScript para la interfaz. El código fuente de diseño de cada pantalla está en the design notes.
 
 <a id="contributing"></a>
 ## Contribuir

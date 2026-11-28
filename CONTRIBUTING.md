@@ -38,7 +38,7 @@ cargo test --manifest-path app/src-tauri/Cargo.toml
 - Engine and tuning changes come with numbers: the seed, the settings, and the win rates before and after. If a change alters the result of an existing seed, say so in the PR and in the changelog.
 - Pot and stack arithmetic must stay exact. Chips never appear or disappear: at every moment the stacks plus the pot equal the starting chips.
 - No new network requests beyond the room connections and the update check.
-- UI changes follow `design/DESIGN.md`: Apple system fonts named by family with the system stack after them, one flat accent `#d7f24a`, flat fills only, hairlines instead of shadows, no emoji in the interface, plain words before numbers. Re-render the screenshots with `python design/render.py .`
+- UI changes follow the design notes: Apple system fonts named by family with the system stack after them, one flat accent `#d7f24a`, flat fills only, hairlines instead of shadows, no emoji in the interface, plain words before numbers. Re-render the screenshots with `python design/render.py .`
 - Update `CHANGELOG.md` under **Unreleased**.
 
 ## Proposing a new player type

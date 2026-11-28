@@ -374,7 +374,7 @@ SparkBot install करें, *Settings* खोलें और अपने �
 <a id="built-with"></a>
 ## किससे बना है
 
-Desktop shell के लिए [Tauri 2](https://tauri.app), टेबल इंजन और ट्यूनिंग लूप के लिए **Rust** (सभी प्रोसेसर cores, कोई ग्राफ़िक्स कार्ड नहीं), bots और runs के लिए **SQLite**, interface के लिए TypeScript। हर स्क्रीन का design source [`design/`](design/DESIGN.md) में है।
+Desktop shell के लिए [Tauri 2](https://tauri.app), टेबल इंजन और ट्यूनिंग लूप के लिए **Rust** (सभी प्रोसेसर cores, कोई ग्राफ़िक्स कार्ड नहीं), bots और runs के लिए **SQLite**, interface के लिए TypeScript। हर स्क्रीन का design source the design notes में है।
 
 <a id="contributing"></a>
 ## योगदान

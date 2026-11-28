@@ -373,7 +373,7 @@ On your own disk, in the SparkBot folder inside Documents. Bots are small JSON f
 <a id="built-with"></a>
 ## Built with
 
-[Tauri 2](https://tauri.app) for the desktop shell, **Rust** for the table engine and the tuning loop (all processor cores, no graphics card), **SQLite** for bots and runs, TypeScript for the interface. The design source for every screen is in [`design/`](design/DESIGN.md).
+[Tauri 2](https://tauri.app) for the desktop shell, **Rust** for the table engine and the tuning loop (all processor cores, no graphics card), **SQLite** for bots and runs, TypeScript for the interface. The design source for every screen is in the design notes.
 
 <a id="contributing"></a>
 ## Contributing

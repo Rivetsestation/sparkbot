@@ -374,7 +374,7 @@ the room、the room、the room、the room 和 the room。在 SparkBot 的 *Setti
 <a id="built-with"></a>
 ## 技术栈
 
-桌面外壳用 [Tauri 2](https://tauri.app)，牌桌引擎和调参循环用 **Rust**（用满所有处理器核心，不需要显卡），机器人和运行记录用 **SQLite**，界面用 TypeScript。每个界面的设计源文件都在 [`design/`](design/DESIGN.md) 中。
+桌面外壳用 [Tauri 2](https://tauri.app)，牌桌引擎和调参循环用 **Rust**（用满所有处理器核心，不需要显卡），机器人和运行记录用 **SQLite**，界面用 TypeScript。每个界面的设计源文件都在 the design notes 中。
 
 <a id="contributing"></a>
 ## 参与贡献
