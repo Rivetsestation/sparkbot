@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest">
+<a href="https://github.com/OWNER/sparkbot/releases/latest">
   <img src="assets/banner.svg" width="100%" alt="SparkBot, un asistente de mesa gratis para mesas en vivo en the biggest rooms y the room: una gráfica de win rate sube a lo largo de 40 sesiones en vivo, de −6.0 a +4.1 bb/100">
 </a>
 
@@ -12,18 +12,18 @@ Ajústalo con cuatro sliders, apúntalo a una mesa y juega: cada mano, cada call
 </p>
 
 <p>
-<a href="https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest"><img src="https://img.shields.io/github/v/release/Rivetsestation/sparkbot-poker-auto-bot?style=flat-square&labelColor=13150f&color=d7f24a&label=release" alt="Última versión de SparkBot"></a>
-<a href="https://github.com/Rivetsestation/sparkbot-poker-auto-bot/stargazers"><img src="https://img.shields.io/github/stars/Rivetsestation/sparkbot-poker-auto-bot?style=flat-square&labelColor=13150f&color=3a3f31" alt="Estrellas de SparkBot en GitHub"></a>
+<a href="https://github.com/OWNER/sparkbot/releases/latest"><img src="https://img.shields.io/github/v/release/OWNER/sparkbot?style=flat-square&labelColor=13150f&color=d7f24a&label=release" alt="Última versión de SparkBot"></a>
+<a href="https://github.com/OWNER/sparkbot/stargazers"><img src="https://img.shields.io/github/stars/OWNER/sparkbot?style=flat-square&labelColor=13150f&color=3a3f31" alt="Estrellas de SparkBot en GitHub"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-3a3f31?style=flat-square&labelColor=13150f" alt="Licencia MIT"></a>
 <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-3a3f31?style=flat-square&labelColor=13150f" alt="Windows, macOS y Linux">
 <img src="https://img.shields.io/badge/rooms-room%20support-d7f24a?style=flat-square&labelColor=13150f" alt="Salas de póker donde juega SparkBot">
-<a href="https://github.com/DISCORD_INVITE"><img src="https://img.shields.io/badge/chat-Discord-3a3f31?style=flat-square&labelColor=13150f" alt="Chat de la comunidad de SparkBot"></a>
+<a href="https://discord.gg/DISCORD_INVITE"><img src="https://img.shields.io/badge/chat-Discord-3a3f31?style=flat-square&labelColor=13150f" alt="Chat de la comunidad de SparkBot"></a>
 </p>
 
 <p>
-<a href="https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip"><img src="https://img.shields.io/badge/Download-Windows-d7f24a?style=for-the-badge&labelColor=13150f&logo=windows&logoColor=eff1e7" alt="Descargar SparkBot, asistente de mesa, para Windows" height="38"></a>
-<a href="https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip"><img src="https://img.shields.io/badge/Download-macOS-d7f24a?style=for-the-badge&labelColor=13150f&logo=apple&logoColor=eff1e7" alt="Descargar SparkBot, asistente de mesa, para macOS" height="38"></a>
-<a href="https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip"><img src="https://img.shields.io/badge/Download-Linux-d7f24a?style=for-the-badge&labelColor=13150f&logo=linux&logoColor=eff1e7" alt="Descargar SparkBot, asistente de mesa, para Linux" height="38"></a>
+<a href="https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-Setup-1.0.0-x64.exe"><img src="https://img.shields.io/badge/Download-Windows-d7f24a?style=for-the-badge&labelColor=13150f&logo=windows&logoColor=eff1e7" alt="Descargar SparkBot, asistente de mesa, para Windows" height="38"></a>
+<a href="https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-universal.dmg"><img src="https://img.shields.io/badge/Download-macOS-d7f24a?style=for-the-badge&labelColor=13150f&logo=apple&logoColor=eff1e7" alt="Descargar SparkBot, asistente de mesa, para macOS" height="38"></a>
+<a href="https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-x86_64.AppImage"><img src="https://img.shields.io/badge/Download-Linux-d7f24a?style=for-the-badge&labelColor=13150f&logo=linux&logoColor=eff1e7" alt="Descargar SparkBot, asistente de mesa, para Linux" height="38"></a>
 </p>
 
 <p>
@@ -91,11 +91,11 @@ Una sola app de escritorio. Inicia sesión en tus cuentas de las salas dentro de
 
 | Sistema | Descarga | Notas |
 |---|---|---|
-| **Windows 10 / 11** (x64) | [SparkBot-Setup-1.0.0-x64.exe](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip) · [.zip portable](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip) | Instalador, o un zip portable que funciona desde cualquier carpeta |
-| **macOS 12+** (Apple Silicon e Intel) | [SparkBot-1.0.0-universal.dmg](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip) | Arrástralo a Aplicaciones |
-| **Linux** (x64) | [SparkBot-1.0.0-x86_64.AppImage](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip) · [sparkbot_1.0.0_amd64.deb](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip) | `chmod +x` al AppImage, o `sudo apt install ./sparkbot_1.0.0_amd64.deb` |
+| **Windows 10 / 11** (x64) | [SparkBot-Setup-1.0.0-x64.exe](https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-Setup-1.0.0-x64.exe) · [.zip portable](https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-portable-x64.zip) | Instalador, o un zip portable que funciona desde cualquier carpeta |
+| **macOS 12+** (Apple Silicon e Intel) | [SparkBot-1.0.0-universal.dmg](https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-universal.dmg) | Arrástralo a Aplicaciones |
+| **Linux** (x64) | [SparkBot-1.0.0-x86_64.AppImage](https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-x86_64.AppImage) · [sparkbot_1.0.0_amd64.deb](https://github.com/OWNER/sparkbot/releases/latest/download/sparkbot_1.0.0_amd64.deb) | `chmod +x` al AppImage, o `sudo apt install ./sparkbot_1.0.0_amd64.deb` |
 
-Los checksums están en `SHA256SUMS.txt` en la [página de versiones](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest).
+Los checksums están en `SHA256SUMS.txt` en la [página de versiones](https://github.com/OWNER/sparkbot/releases/latest).
 
 **Requisitos del sistema:** un procesador de 64 bits (más núcleos manejan más mesas), 4 GB de RAM y 200 MB de espacio libre en disco. No hace falta tarjeta gráfica y nada se ejecuta en la nube.
 

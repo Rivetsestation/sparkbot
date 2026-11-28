@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest">
+<a href="https://github.com/OWNER/sparkbot/releases/latest">
   <img src="assets/banner.svg" width="100%" alt="SparkBot ผู้ช่วยโต๊ะโปกเกอร์ฟรี สำหรับโต๊ะจริงที่ the biggest rooms และ the room: กราฟวินเรทไต่ขึ้นตลอด 40 เซสชันจริง จาก −6.0 เป็น +4.1 bb/100">
 </a>
 
@@ -12,18 +12,18 @@ SparkBot คือบ็อตโป๊กเกอร์ฟรีและโ�
 </p>
 
 <p>
-<a href="https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest"><img src="https://img.shields.io/github/v/release/Rivetsestation/sparkbot-poker-auto-bot?style=flat-square&labelColor=13150f&color=d7f24a&label=release" alt="เวอร์ชันล่าสุดของ SparkBot"></a>
-<a href="https://github.com/Rivetsestation/sparkbot-poker-auto-bot/stargazers"><img src="https://img.shields.io/github/stars/Rivetsestation/sparkbot-poker-auto-bot?style=flat-square&labelColor=13150f&color=3a3f31" alt="ดาว GitHub ของ SparkBot"></a>
+<a href="https://github.com/OWNER/sparkbot/releases/latest"><img src="https://img.shields.io/github/v/release/OWNER/sparkbot?style=flat-square&labelColor=13150f&color=d7f24a&label=release" alt="เวอร์ชันล่าสุดของ SparkBot"></a>
+<a href="https://github.com/OWNER/sparkbot/stargazers"><img src="https://img.shields.io/github/stars/OWNER/sparkbot?style=flat-square&labelColor=13150f&color=3a3f31" alt="ดาว GitHub ของ SparkBot"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-3a3f31?style=flat-square&labelColor=13150f" alt="สัญญาอนุญาต MIT"></a>
 <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-3a3f31?style=flat-square&labelColor=13150f" alt="Windows, macOS และ Linux">
 <img src="https://img.shields.io/badge/rooms-room%20support-d7f24a?style=flat-square&labelColor=13150f" alt="ห้องโป๊กเกอร์ที่ SparkBot เล่นได้">
-<a href="https://github.com/DISCORD_INVITE"><img src="https://img.shields.io/badge/chat-Discord-3a3f31?style=flat-square&labelColor=13150f" alt="ห้องแชทคอมมูนิตี้ SparkBot"></a>
+<a href="https://discord.gg/DISCORD_INVITE"><img src="https://img.shields.io/badge/chat-Discord-3a3f31?style=flat-square&labelColor=13150f" alt="ห้องแชทคอมมูนิตี้ SparkBot"></a>
 </p>
 
 <p>
-<a href="https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip"><img src="https://img.shields.io/badge/Download-Windows-d7f24a?style=for-the-badge&labelColor=13150f&logo=windows&logoColor=eff1e7" alt="ดาวน์โหลด SparkBot ผู้ช่วยโต๊ะโปกเกอร์ สำหรับ Windows" height="38"></a>
-<a href="https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip"><img src="https://img.shields.io/badge/Download-macOS-d7f24a?style=for-the-badge&labelColor=13150f&logo=apple&logoColor=eff1e7" alt="ดาวน์โหลด SparkBot ผู้ช่วยโต๊ะโปกเกอร์ สำหรับ macOS" height="38"></a>
-<a href="https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip"><img src="https://img.shields.io/badge/Download-Linux-d7f24a?style=for-the-badge&labelColor=13150f&logo=linux&logoColor=eff1e7" alt="ดาวน์โหลด SparkBot ผู้ช่วยโต๊ะโปกเกอร์ สำหรับ Linux" height="38"></a>
+<a href="https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-Setup-1.0.0-x64.exe"><img src="https://img.shields.io/badge/Download-Windows-d7f24a?style=for-the-badge&labelColor=13150f&logo=windows&logoColor=eff1e7" alt="ดาวน์โหลด SparkBot ผู้ช่วยโต๊ะโปกเกอร์ สำหรับ Windows" height="38"></a>
+<a href="https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-universal.dmg"><img src="https://img.shields.io/badge/Download-macOS-d7f24a?style=for-the-badge&labelColor=13150f&logo=apple&logoColor=eff1e7" alt="ดาวน์โหลด SparkBot ผู้ช่วยโต๊ะโปกเกอร์ สำหรับ macOS" height="38"></a>
+<a href="https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-x86_64.AppImage"><img src="https://img.shields.io/badge/Download-Linux-d7f24a?style=for-the-badge&labelColor=13150f&logo=linux&logoColor=eff1e7" alt="ดาวน์โหลด SparkBot ผู้ช่วยโต๊ะโปกเกอร์ สำหรับ Linux" height="38"></a>
 </p>
 
 <p>
@@ -91,11 +91,11 @@ SparkBot คือบ็อตโป๊กเกอร์ฟรีและโ�
 
 | ระบบ | ดาวน์โหลด | หมายเหตุ |
 |---|---|---|
-| <b>Windows 10 / 11</b> (x64) | [SparkBot-Setup-1.0.0-x64.exe](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip) · [.zip แบบพกพา](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip) | ตัวติดตั้ง หรือไฟล์ zip แบบพกพาที่รันจากโฟลเดอร์ไหนก็ได้ |
-| <b>macOS 12+</b> (Apple Silicon และ Intel) | [SparkBot-1.0.0-universal.dmg](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip) | ลากไปไว้ใน Applications |
-| <b>Linux</b> (x64) | [SparkBot-1.0.0-x86_64.AppImage](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip) · [sparkbot_1.0.0_amd64.deb](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip) | สั่ง `chmod +x` กับไฟล์ AppImage หรือ `sudo apt install ./sparkbot_1.0.0_amd64.deb` |
+| <b>Windows 10 / 11</b> (x64) | [SparkBot-Setup-1.0.0-x64.exe](https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-Setup-1.0.0-x64.exe) · [.zip แบบพกพา](https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-portable-x64.zip) | ตัวติดตั้ง หรือไฟล์ zip แบบพกพาที่รันจากโฟลเดอร์ไหนก็ได้ |
+| <b>macOS 12+</b> (Apple Silicon และ Intel) | [SparkBot-1.0.0-universal.dmg](https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-universal.dmg) | ลากไปไว้ใน Applications |
+| <b>Linux</b> (x64) | [SparkBot-1.0.0-x86_64.AppImage](https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-x86_64.AppImage) · [sparkbot_1.0.0_amd64.deb](https://github.com/OWNER/sparkbot/releases/latest/download/sparkbot_1.0.0_amd64.deb) | สั่ง `chmod +x` กับไฟล์ AppImage หรือ `sudo apt install ./sparkbot_1.0.0_amd64.deb` |
 
-ค่า checksum อยู่ในไฟล์ `SHA256SUMS.txt` บน [หน้า releases](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest)
+ค่า checksum อยู่ในไฟล์ `SHA256SUMS.txt` บน [หน้า releases](https://github.com/OWNER/sparkbot/releases/latest)
 
 <b>สเปกที่ต้องใช้:</b> ซีพียู 64 บิต (ยิ่งคอร์เยอะ ยิ่งขับโต๊ะได้มาก), แรม 4 GB, พื้นที่ว่างในดิสก์ 200 MB ไม่ต้องใช้การ์ดจอ และไม่มีอะไรรันบนคลาวด์
 

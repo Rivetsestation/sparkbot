@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<a href="https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest">
+<a href="https://github.com/OWNER/sparkbot/releases/latest">
   <img src="assets/banner.svg" width="100%" alt="SparkBot، بوت بوكر مجاني ينفذ تلقائيًا على الطاولات الحية في the room وthe room وthe room وthe room وthe room: منحنى معدل الفوز يصعد عبر 40 جلسة حية، من −6.0 إلى +4.1 bb/100">
 </a>
 
@@ -16,18 +16,18 @@ SparkBot بوت بوكر مجاني ومفتوح المصدر يلعب عنك ع
 </p>
 
 <p>
-<a href="https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest"><img src="https://img.shields.io/github/v/release/Rivetsestation/sparkbot-poker-auto-bot?style=flat-square&labelColor=13150f&color=d7f24a&label=release" alt="أحدث إصدار من SparkBot"></a>
-<a href="https://github.com/Rivetsestation/sparkbot-poker-auto-bot/stargazers"><img src="https://img.shields.io/github/stars/Rivetsestation/sparkbot-poker-auto-bot?style=flat-square&labelColor=13150f&color=3a3f31" alt="نجوم SparkBot على GitHub"></a>
+<a href="https://github.com/OWNER/sparkbot/releases/latest"><img src="https://img.shields.io/github/v/release/OWNER/sparkbot?style=flat-square&labelColor=13150f&color=d7f24a&label=release" alt="أحدث إصدار من SparkBot"></a>
+<a href="https://github.com/OWNER/sparkbot/stargazers"><img src="https://img.shields.io/github/stars/OWNER/sparkbot?style=flat-square&labelColor=13150f&color=3a3f31" alt="نجوم SparkBot على GitHub"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-3a3f31?style=flat-square&labelColor=13150f" alt="رخصة MIT"></a>
 <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-3a3f31?style=flat-square&labelColor=13150f" alt="Windows وmacOS وLinux">
 <img src="https://img.shields.io/badge/rooms-room%20support-d7f24a?style=flat-square&labelColor=13150f" alt="غرف البوكر التي يلعب فيها SparkBot">
-<a href="https://github.com/DISCORD_INVITE"><img src="https://img.shields.io/badge/chat-Discord-3a3f31?style=flat-square&labelColor=13150f" alt="دردشة مجتمع SparkBot"></a>
+<a href="https://discord.gg/DISCORD_INVITE"><img src="https://img.shields.io/badge/chat-Discord-3a3f31?style=flat-square&labelColor=13150f" alt="دردشة مجتمع SparkBot"></a>
 </p>
 
 <p>
-<a href="https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip"><img src="https://img.shields.io/badge/Download-Windows-d7f24a?style=for-the-badge&labelColor=13150f&logo=windows&logoColor=eff1e7" alt="تنزيل بوت البوكر التلقائي SparkBot لنظام Windows" height="38"></a>
-<a href="https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip"><img src="https://img.shields.io/badge/Download-macOS-d7f24a?style=for-the-badge&labelColor=13150f&logo=apple&logoColor=eff1e7" alt="تنزيل بوت البوكر التلقائي SparkBot لنظام macOS" height="38"></a>
-<a href="https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip"><img src="https://img.shields.io/badge/Download-Linux-d7f24a?style=for-the-badge&labelColor=13150f&logo=linux&logoColor=eff1e7" alt="تنزيل بوت البوكر التلقائي SparkBot لنظام Linux" height="38"></a>
+<a href="https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-Setup-1.0.0-x64.exe"><img src="https://img.shields.io/badge/Download-Windows-d7f24a?style=for-the-badge&labelColor=13150f&logo=windows&logoColor=eff1e7" alt="تنزيل بوت البوكر التلقائي SparkBot لنظام Windows" height="38"></a>
+<a href="https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-universal.dmg"><img src="https://img.shields.io/badge/Download-macOS-d7f24a?style=for-the-badge&labelColor=13150f&logo=apple&logoColor=eff1e7" alt="تنزيل بوت البوكر التلقائي SparkBot لنظام macOS" height="38"></a>
+<a href="https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-x86_64.AppImage"><img src="https://img.shields.io/badge/Download-Linux-d7f24a?style=for-the-badge&labelColor=13150f&logo=linux&logoColor=eff1e7" alt="تنزيل بوت البوكر التلقائي SparkBot لنظام Linux" height="38"></a>
 </p>
 
 <img src="assets/gifs/sparkbot-win-rate-by-session.gif" width="92%" alt="عرض اللعب الحي في SparkBot: معدل فوز البوت Granite يرتفع جلسة بعد جلسة من −6.0 إلى +4.1 bb/100 بينما تتحرك منزلقات أسلوبه الأربعة وتضيء الغرف التي يتغلب عليها">
@@ -91,11 +91,11 @@ SparkBot بوت بوكر مجاني ومفتوح المصدر يلعب عنك ع
 
 | النظام | التنزيل | ملاحظات |
 |---|---|---|
-| **Windows 10 / 11** ‏(x64) | [SparkBot-Setup-1.0.0-x64.exe](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip) · [نسخة محمولة .zip](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip) | مثبّت، أو ملف zip محمول يعمل من أي مجلد |
-| **macOS 12+** ‏(Apple Silicon وIntel) | [SparkBot-1.0.0-universal.dmg](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip) | اسحبه إلى Applications |
-| **Linux** ‏(x64) | [SparkBot-1.0.0-x86_64.AppImage](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip) · [sparkbot_1.0.0_amd64.deb](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip) | نفّذ `chmod +x` على ملف AppImage، أو `sudo apt install ./sparkbot_1.0.0_amd64.deb` |
+| **Windows 10 / 11** ‏(x64) | [SparkBot-Setup-1.0.0-x64.exe](https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-Setup-1.0.0-x64.exe) · [نسخة محمولة .zip](https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-portable-x64.zip) | مثبّت، أو ملف zip محمول يعمل من أي مجلد |
+| **macOS 12+** ‏(Apple Silicon وIntel) | [SparkBot-1.0.0-universal.dmg](https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-universal.dmg) | اسحبه إلى Applications |
+| **Linux** ‏(x64) | [SparkBot-1.0.0-x86_64.AppImage](https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-x86_64.AppImage) · [sparkbot_1.0.0_amd64.deb](https://github.com/OWNER/sparkbot/releases/latest/download/sparkbot_1.0.0_amd64.deb) | نفّذ `chmod +x` على ملف AppImage، أو `sudo apt install ./sparkbot_1.0.0_amd64.deb` |
 
-المجاميع الاختبارية موجودة في `SHA256SUMS.txt` على [صفحة الإصدارات](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest).
+المجاميع الاختبارية موجودة في `SHA256SUMS.txt` على [صفحة الإصدارات](https://github.com/OWNER/sparkbot/releases/latest).
 
 **متطلبات النظام:** معالج 64 بت (الأنوية الأكثر تشغّل طاولات أكثر)، و4 GB من ذاكرة RAM، و200 MB من المساحة الحرة على القرص. لا حاجة إلى بطاقة رسوميات، ولا شيء يعمل في السحابة.
 

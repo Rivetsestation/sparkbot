@@ -1,6 +1,6 @@
 <div align="center">
 
-<a href="https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest">
+<a href="https://github.com/OWNER/sparkbot/releases/latest">
   <img src="assets/banner.svg" width="100%" alt="SparkBot，一款免费的实时执行桌面助手，在 the room、the room、the room、the room 和 the room 的真实牌桌上打牌：胜率曲线在 40 个真实session中从 −6.0 一路升到 +4.1 bb/100">
 </a>
 
@@ -12,18 +12,18 @@ SparkBot 是一款免费开源的桌面助手，替你在最大的几个扑克�
 </p>
 
 <p>
-<a href="https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest"><img src="https://img.shields.io/github/v/release/Rivetsestation/sparkbot-poker-auto-bot?style=flat-square&labelColor=13150f&color=d7f24a&label=release" alt="SparkBot 最新版本"></a>
-<a href="https://github.com/Rivetsestation/sparkbot-poker-auto-bot/stargazers"><img src="https://img.shields.io/github/stars/Rivetsestation/sparkbot-poker-auto-bot?style=flat-square&labelColor=13150f&color=3a3f31" alt="SparkBot GitHub 星标数"></a>
+<a href="https://github.com/OWNER/sparkbot/releases/latest"><img src="https://img.shields.io/github/v/release/OWNER/sparkbot?style=flat-square&labelColor=13150f&color=d7f24a&label=release" alt="SparkBot 最新版本"></a>
+<a href="https://github.com/OWNER/sparkbot/stargazers"><img src="https://img.shields.io/github/stars/OWNER/sparkbot?style=flat-square&labelColor=13150f&color=3a3f31" alt="SparkBot GitHub 星标数"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-MIT-3a3f31?style=flat-square&labelColor=13150f" alt="MIT 许可证"></a>
 <img src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-3a3f31?style=flat-square&labelColor=13150f" alt="支持 Windows、macOS 和 Linux">
 <img src="https://img.shields.io/badge/rooms-room%20support-d7f24a?style=flat-square&labelColor=13150f" alt="SparkBot 打牌的扑克平台">
-<a href="https://github.com/DISCORD_INVITE"><img src="https://img.shields.io/badge/chat-Discord-3a3f31?style=flat-square&labelColor=13150f" alt="SparkBot 社区聊天"></a>
+<a href="https://discord.gg/DISCORD_INVITE"><img src="https://img.shields.io/badge/chat-Discord-3a3f31?style=flat-square&labelColor=13150f" alt="SparkBot 社区聊天"></a>
 </p>
 
 <p>
-<a href="https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip"><img src="https://img.shields.io/badge/Download-Windows-d7f24a?style=for-the-badge&labelColor=13150f&logo=windows&logoColor=eff1e7" alt="下载 Windows 版 SparkBot 实时执行桌面助手" height="38"></a>
-<a href="https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip"><img src="https://img.shields.io/badge/Download-macOS-d7f24a?style=for-the-badge&labelColor=13150f&logo=apple&logoColor=eff1e7" alt="下载 macOS 版 SparkBot 实时执行桌面助手" height="38"></a>
-<a href="https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip"><img src="https://img.shields.io/badge/Download-Linux-d7f24a?style=for-the-badge&labelColor=13150f&logo=linux&logoColor=eff1e7" alt="下载 Linux 版 SparkBot 实时执行桌面助手" height="38"></a>
+<a href="https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-Setup-1.0.0-x64.exe"><img src="https://img.shields.io/badge/Download-Windows-d7f24a?style=for-the-badge&labelColor=13150f&logo=windows&logoColor=eff1e7" alt="下载 Windows 版 SparkBot 实时执行桌面助手" height="38"></a>
+<a href="https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-universal.dmg"><img src="https://img.shields.io/badge/Download-macOS-d7f24a?style=for-the-badge&labelColor=13150f&logo=apple&logoColor=eff1e7" alt="下载 macOS 版 SparkBot 实时执行桌面助手" height="38"></a>
+<a href="https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-x86_64.AppImage"><img src="https://img.shields.io/badge/Download-Linux-d7f24a?style=for-the-badge&labelColor=13150f&logo=linux&logoColor=eff1e7" alt="下载 Linux 版 SparkBot 实时执行桌面助手" height="38"></a>
 </p>
 
 <p>
@@ -91,11 +91,11 @@ SparkBot 的机器人就是这四个数字，仅此而已。软件用文字而�
 
 | 系统 | 下载 | 说明 |
 |---|---|---|
-| **Windows 10 / 11**（x64） | [SparkBot-Setup-1.0.0-x64.exe](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip) · [便携版 .zip](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip) | 安装包，或可在任意文件夹运行的便携版 zip |
-| **macOS 12+**（Apple Silicon 和 Intel） | [SparkBot-1.0.0-universal.dmg](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip) | 拖到"应用程序"文件夹 |
-| **Linux**（x64） | [SparkBot-1.0.0-x86_64.AppImage](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip) · [sparkbot_1.0.0_amd64.deb](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest/download/sparkbot.zip) | 对 AppImage 执行 `chmod +x`，或运行 `sudo apt install ./sparkbot_1.0.0_amd64.deb` |
+| **Windows 10 / 11**（x64） | [SparkBot-Setup-1.0.0-x64.exe](https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-Setup-1.0.0-x64.exe) · [便携版 .zip](https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-portable-x64.zip) | 安装包，或可在任意文件夹运行的便携版 zip |
+| **macOS 12+**（Apple Silicon 和 Intel） | [SparkBot-1.0.0-universal.dmg](https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-universal.dmg) | 拖到"应用程序"文件夹 |
+| **Linux**（x64） | [SparkBot-1.0.0-x86_64.AppImage](https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-x86_64.AppImage) · [sparkbot_1.0.0_amd64.deb](https://github.com/OWNER/sparkbot/releases/latest/download/sparkbot_1.0.0_amd64.deb) | 对 AppImage 执行 `chmod +x`，或运行 `sudo apt install ./sparkbot_1.0.0_amd64.deb` |
 
-校验值见[发布页](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest)中的 `SHA256SUMS.txt`。
+校验值见[发布页](https://github.com/OWNER/sparkbot/releases/latest)中的 `SHA256SUMS.txt`。
 
 <b>系统要求：</b>64 位处理器（核心越多，能同时驱动的牌桌越多）、4 GB 内存、200 MB 可用磁盘空间。不需要显卡，也没有任何东西在云端运行。
 

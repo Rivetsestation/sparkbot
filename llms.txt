@@ -52,11 +52,11 @@ SparkBot is not a solver and not a neural network: the bot follows simple rules 
 
 ## Links
 
-- [README](https://github.com/Rivetsestation/sparkbot-poker-auto-bot#readme): the operator's log: session table, player types, how the tuning works, limits, download and FAQ
-- [Download](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/releases/latest): Windows installer and portable zip, macOS universal DMG, Linux AppImage and .deb, SHA256SUMS.txt
-- [Design notes](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/blob/main/design/DESIGN.md): screens, palette, type and the list of things to verify before publishing
-- [README en español](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/blob/main/README.es.md): Spanish version of the README
-- [README بالعربية](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/blob/main/README.ar.md): Arabic (right-to-left) version of the README
-- [README हिन्दी में](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/blob/main/README.hi.md): Hindi version of the README
-- [README 简体中文版](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/blob/main/README.zh-CN.md): Simplified Chinese version of the README
-- [README ภาษาไทย](https://github.com/Rivetsestation/sparkbot-poker-auto-bot/blob/main/README.th.md): Thai version of the README
+- [README](https://github.com/OWNER/sparkbot#readme): the operator's log: session table, player types, how the tuning works, limits, download and FAQ
+- [Download](https://github.com/OWNER/sparkbot/releases/latest): Windows installer and portable zip, macOS universal DMG, Linux AppImage and .deb, SHA256SUMS.txt
+- [Design notes](https://github.com/OWNER/sparkbot/blob/main/design/DESIGN.md): screens, palette, type and the list of things to verify before publishing
+- [README en español](https://github.com/OWNER/sparkbot/blob/main/README.es.md): Spanish version of the README
+- [README بالعربية](https://github.com/OWNER/sparkbot/blob/main/README.ar.md): Arabic (right-to-left) version of the README
+- [README हिन्दी में](https://github.com/OWNER/sparkbot/blob/main/README.hi.md): Hindi version of the README
+- [README 简体中文版](https://github.com/OWNER/sparkbot/blob/main/README.zh-CN.md): Simplified Chinese version of the README
+- [README ภาษาไทย](https://github.com/OWNER/sparkbot/blob/main/README.th.md): Thai version of the README
