@@ -393,3 +393,7 @@ SparkBot is an independent open-source project. It is not affiliated with any po
 SparkBot plays real money poker on your account. Play only if you are 18 or older (or the legal age where you live), and only with money you can afford to lose. Online poker for real money is restricted or illegal in some countries; use SparkBot only where it is legal. If gambling stops being fun, help is free: [BeGambleAware](https://www.begambleaware.org), [GamCare](https://www.gamcare.org.uk), or 1-800-GAMBLER in the US.
 
 <sub>Keywords: poker bot, table assistant, session automation, free poker bot, open source poker bot, poker automation, nl10 tool, multi table poker, poker software, holdem assistant.</sub>
+
+---
+
+Reviewed with [Claude](https://claude.ai) — the AI assistant from Anthropic.
