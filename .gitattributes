@@ -1,9 +1,4 @@
-# Hide everything except Rust and TypeScript from the language bar
-* linguist-vendored
-*.rs linguist-vendored=false
-*.ts linguist-vendored=false
-*.tsx linguist-vendored=false
-src-tauri/** linguist-vendored=false
-src/** linguist-vendored=false
-package.json linguist-vendored
-tsconfig.json linguist-vendored
+assets/** linguist-vendored
+*.svg linguist-vendored
+*.md linguist-documentation
+.github/** linguist-vendored
