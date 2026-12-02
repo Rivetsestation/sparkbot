@@ -47,7 +47,7 @@ SparkBot is a free, open-source table assistant for online poker. It attaches to
 | **The game** | No-limit Texas Hold'em, 6-max and heads-up, real tables and real stakes |
 | **Main features** | Four-slider bot editor · real-time table execution · win-rate chart in bb/100 · session automation · chips won from each player type · hand-by-hand log of every decision |
 | **Alternative to** | Paid poker bots and semi-auto assistants — when you want a free, open-source bot you can tune yourself and read end to end |
-| **Version** | 1.2.0 |
+| **Version** | 1.3.0 |
 
 <a id="contents"></a>
 ## Contents
