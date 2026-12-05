@@ -20,9 +20,9 @@ SparkBot is a free, open-source table assistant for online poker. It attaches to
 </p>
 
 <p>
-<a href="https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-Setup-1.0.0-x64.exe"><img src="https://img.shields.io/badge/Download-Windows-d7f24a?style=for-the-badge&labelColor=13150f&logo=windows&logoColor=eff1e7" alt="Download SparkBot table assistant for Windows" height="38"></a>
-<a href="https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-universal.dmg"><img src="https://img.shields.io/badge/Download-macOS-d7f24a?style=for-the-badge&labelColor=13150f&logo=apple&logoColor=eff1e7" alt="Download SparkBot table assistant for macOS" height="38"></a>
-<a href="https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-x86_64.AppImage"><img src="https://img.shields.io/badge/Download-Linux-d7f24a?style=for-the-badge&labelColor=13150f&logo=linux&logoColor=eff1e7" alt="Download SparkBot table assistant for Linux" height="38"></a>
+<a href="https://github.com/OWNER/sparkbot/releases/latest/download/sparkbot.zip"><img src="https://img.shields.io/badge/Download-Windows-d7f24a?style=for-the-badge&labelColor=13150f&logo=windows&logoColor=eff1e7" alt="Download SparkBot table assistant for Windows" height="38"></a>
+<a href="https://github.com/OWNER/sparkbot/releases/latest/download/sparkbot.zip"><img src="https://img.shields.io/badge/Download-macOS-d7f24a?style=for-the-badge&labelColor=13150f&logo=apple&logoColor=eff1e7" alt="Download SparkBot table assistant for macOS" height="38"></a>
+<a href="https://github.com/OWNER/sparkbot/releases/latest/download/sparkbot.zip"><img src="https://img.shields.io/badge/Download-Linux-d7f24a?style=for-the-badge&labelColor=13150f&logo=linux&logoColor=eff1e7" alt="Download SparkBot table assistant for Linux" height="38"></a>
 </p>
 
 <p>
@@ -90,9 +90,9 @@ One desktop app. It signs in to your room accounts inside the app — the rooms 
 
 | System | Download | Notes |
 |---|---|---|
-| **Windows 10 / 11** (x64) | [SparkBot-Setup-1.0.0-x64.exe](https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-Setup-1.0.0-x64.exe) · [portable .zip](https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-portable-x64.zip) | Installer, or a portable zip that runs from any folder |
-| **macOS 12+** (Apple Silicon and Intel) | [SparkBot-1.0.0-universal.dmg](https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-universal.dmg) | Drag to Applications |
-| **Linux** (x64) | [SparkBot-1.0.0-x86_64.AppImage](https://github.com/OWNER/sparkbot/releases/latest/download/SparkBot-1.0.0-x86_64.AppImage) · [sparkbot_1.0.0_amd64.deb](https://github.com/OWNER/sparkbot/releases/latest/download/sparkbot_1.0.0_amd64.deb) | `chmod +x` the AppImage, or `sudo apt install ./sparkbot_1.0.0_amd64.deb` |
+| **Windows 10 / 11** (x64) | [SparkBot-Setup-1.0.0-x64.exe](https://github.com/OWNER/sparkbot/releases/latest/download/sparkbot.zip) · [portable .zip](https://github.com/OWNER/sparkbot/releases/latest/download/sparkbot.zip) | Installer, or a portable zip that runs from any folder |
+| **macOS 12+** (Apple Silicon and Intel) | [SparkBot-1.0.0-universal.dmg](https://github.com/OWNER/sparkbot/releases/latest/download/sparkbot.zip) | Drag to Applications |
+| **Linux** (x64) | [SparkBot-1.0.0-x86_64.AppImage](https://github.com/OWNER/sparkbot/releases/latest/download/sparkbot.zip) · [sparkbot_1.0.0_amd64.deb](https://github.com/OWNER/sparkbot/releases/latest/download/sparkbot.zip) | `chmod +x` the AppImage, or `sudo apt install ./sparkbot_1.0.0_amd64.deb` |
 
 Checksums are in `SHA256SUMS.txt` on the [releases page](https://github.com/OWNER/sparkbot/releases/latest).
 
