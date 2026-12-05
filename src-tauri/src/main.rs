@@ -12,7 +12,7 @@ pub struct AppConfig {
 
 impl Default for AppConfig {
     fn default() -> Self {
-        Self { version: "1.3.0".into(), autosave: true, theme: "dark".into() }
+        Self { version: "1.3.1".into(), autosave: true, theme: "dark".into() }
     }
 }
 

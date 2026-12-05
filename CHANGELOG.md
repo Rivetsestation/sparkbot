@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.3.1 — 05 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Tuning loop keeps your slider changes after a session restart
+- Session stats survive an app update
+
 ## [1.3.0] - 2026-12-02
 
 ### Added
