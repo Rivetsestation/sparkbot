@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.3.2 — 06 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Tuning session keeps its progress after a reconnect
+- Evolve chart zoom persists between runs
+
 ## 1.3.1 — 05 December 2026
 
 A maintenance release.
