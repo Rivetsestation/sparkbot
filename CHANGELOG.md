@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.3.10 — 25 December 2026
+
+A maintenance release.
+
+### Fixes
+
+- Tuning session restores after restart
+- Evolve chart exports with labels
+
 ## 1.3.9 — 24 December 2026
 
 A maintenance release.
