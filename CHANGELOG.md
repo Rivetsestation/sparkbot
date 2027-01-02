@@ -5,6 +5,15 @@ The format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/) and 
 
 ## [Unreleased]
 
+## 1.3.15 — 02 January 2027
+
+A maintenance release.
+
+### Fixes
+
+- Tuning session restores after restart
+- Warm-up skips the first tuning frame
+
 ## 1.3.14 — 29 December 2026
 
 A maintenance release.
